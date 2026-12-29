@@ -1,0 +1,31 @@
+{
+  "name": "subclean-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI & library to inspect MP4/MOV soft vs. hardcoded subtitles, shift/clean/convert SRT & WebVTT files, and strip soft subtitle tracks via FFmpeg.",
+  "type": "module",
+  "bin": {
+    "subclean": "./bin/subclean.mjs"
+  },
+  "main": "./src/index.mjs",
+  "scripts": {
+    "test": "node --test test.mjs"
+  },
+  "keywords": [
+    "subtitles",
+    "srt",
+    "vtt",
+    "webvtt",
+    "video",
+    "mp4",
+    "ffmpeg",
+    "subtitle-remover",
+    "hardcoded-subtitles",
+    "cli"
+  ],
+  "homepage": "https://puriora.com/tools",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lisiyuan2027/subclean-cli.git"
+  },
+  "license": "MIT"
+}
